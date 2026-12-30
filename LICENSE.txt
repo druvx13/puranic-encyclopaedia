@@ -1,0 +1,20 @@
+LICENSING & ATTRIBUTION
+
+1. SOURCE TEXT (Purāṇic Encyclopaedia / pese.dict.xdxf)
+   Based on Mani, Vettam: Puranic Encyclopaedia. A comprehensive dictionary
+   with special reference to the Epic and Puranic literature. Delhi: 1975.
+   Input by Cologne Digital Sanskrit Lexicon (CDSL) [GRETIL-Version vom 25.01.2018].
+   (C) Copyright 2014 The Sanskrit Library and Thomas Malten.
+   Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 3.0
+   Unported (CC BY-NC-SA 3.0):
+   http://creativecommons.org/licenses/by-nc-sa/3.0/
+
+2. HTML / CSS / JAVASCRIPT PRESENTATION & ARCHIVE BUILD
+   MIT License (applicable solely to the layout, CSS, JS, and packaging code;
+   all derivative text remains under CC BY-NC-SA 3.0 as stated above).
+
+3. BUNDLED TYPEFACE (Castoro)
+   Castoro by Tiro Typeworks (John Hudson), bundled as self-hosted WOFF2/WOFF
+   web fonts in assets/fonts/ (Regular, Medium, Semibold, Bold & Italics).
+   See the SIL Open Font License v1.1 / Tiro Typeworks license terms accompanying
+   your original Castoro distribution (https://scripts.sil.org/OFL_web).

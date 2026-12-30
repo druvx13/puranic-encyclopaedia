@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Harvard-Kyoto to Unicode diacritic reference table and scholarly glossary of Purāṇic terms.">
+  <meta name="author" content="Purāṇic Encyclopaedia Digital Archive">
+  <title>Transliteration &amp; Glossary &mdash; Purāṇic Encyclopaedia</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Last updated: 2026-12-30 -->
+<body id="top">
+  <div class="page-wrap">
+    <header>
+      <p class="eyebrow"><a href="index.html">Purāṇic Encyclopaedia</a> &gt; Transliteration &amp; Glossary</p>
+      <h1 class="center">Transliteration &amp; Glossary</h1>
+      <p class="center subtitle">Harvard-Kyoto / GRETIL Encoding Table &amp; Key Purāṇic Terminology</p>
+      <hr>
+      <nav class="alpha-nav" aria-label="Alphabetical Volumes">
+  <a href="index.html">Index</a>
+  <a href="letters/a.html" title="Volume A – Ā">A</a>
+  <a href="letters/b.html" title="Volume B">B</a>
+  <a href="letters/c.html" title="Volume C">C</a>
+  <a href="letters/d.html" title="Volume D – Ḍ">D</a>
+  <a href="letters/e.html" title="Volume E">E</a>
+  <a href="letters/f.html" title="Volume F">F</a>
+  <a href="letters/g.html" title="Volume G">G</a>
+  <a href="letters/h.html" title="Volume H">H</a>
+  <a href="letters/i.html" title="Volume I – Ī">I</a>
+  <a href="letters/j.html" title="Volume J">J</a>
+  <a href="letters/k.html" title="Volume K">K</a>
+  <a href="letters/l.html" title="Volume L">L</a>
+  <a href="letters/m.html" title="Volume M">M</a>
+  <a href="letters/n.html" title="Volume N – Ṅ">N</a>
+  <a href="letters/o.html" title="Volume O">O</a>
+  <a href="letters/p.html" title="Volume P">P</a>
+  <a href="letters/r.html" title="Volume R – Ṛ">R</a>
+  <a href="letters/s.html" title="Volume S – Ṣ">S</a>
+  <a href="letters/sh.html" title="Volume Ś">Ś</a>
+  <a href="letters/t.html" title="Volume T – Ṭ">T</a>
+  <a href="letters/u.html" title="Volume U – Ū">U</a>
+  <a href="letters/v.html" title="Volume V">V</a>
+  <a href="letters/y.html" title="Volume Y">Y</a>
+</nav>
+      <hr>
+    </header>
+
+    <main>
+      <section>
+        <h2>1. Harvard-Kyoto &amp; GRETIL Unicode Mapping</h2>
+        <p>The headword keys (<code>&lt;k&gt;</code>) in <code>pese.dict.xdxf</code> use Harvard-Kyoto conventions (plus <code>z</code>/<code>Z</code> for palatal <code>ś</code>/<code>Ś</code> in the source file), while display text uses Unicode UTF-8 diacritics. The table below reproduces the multibyte sequence legend from the source XML header.</p>
+        <div class="table-scroll">
+          <table>
+            <caption>Table 1 &mdash; Source Multibyte Diacritic Sequences</caption>
+            <thead>
+              <tr>
+                <th>Description</th>
+                <th>Unicode Character</th>
+                <th>Common ASCII / HK</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Long a</td><td><code>ā</code> / <code>Ā</code></td><td><code>A</code></td><td>Long open vowel</td></tr>
+              <tr><td>Long i</td><td><code>ī</code> / <code>Ī</code></td><td><code>I</code></td><td>Long close front vowel</td></tr>
+              <tr><td>Long u</td><td><code>ū</code> / <code>Ū</code></td><td><code>U</code></td><td>Long close back vowel</td></tr>
+              <tr><td>Vocalic r</td><td><code>ṛ</code> / <code>Ṛ</code></td><td><code>R</code></td><td>Syllabic r (e.g., <i>Kṛṣṇa</i>)</td></tr>
+              <tr><td>Long vocalic r</td><td><code>ṝ</code></td><td><code>RR</code></td><td>Long syllabic r</td></tr>
+              <tr><td>Vocalic l</td><td><code>ḷ</code> / <code>Ḷ</code></td><td><code>lR</code></td><td>Syllabic l</td></tr>
+              <tr><td>Long vocalic l</td><td><code>ḹ</code></td><td><code>lRR</code></td><td>Long syllabic l</td></tr>
+              <tr><td>Velar nasal</td><td><code>ṅ</code> / <code>Ṅ</code></td><td><code>G</code></td><td>As in <i>Gaṅgā</i></td></tr>
+              <tr><td>Palatal nasal</td><td><code>ñ</code> / <code>Ñ</code></td><td><code>J</code></td><td>As in <i>Pañcatantra</i></td></tr>
+              <tr><td>Retroflex stops</td><td><code>ṭ ḍ ṇ</code> / <code>Ṭ Ḍ Ṇ</code></td><td><code>T D N</code></td><td>Filed under T, D, N vols.</td></tr>
+              <tr><td>Palatal sibilant</td><td><code>ś</code> / <code>Ś</code></td><td><code>z</code> / <code>Z</code></td><td>Dedicated <a href="letters/sh.html">Volume Ś</a></td></tr>
+              <tr><td>Retroflex sibilant</td><td><code>ṣ</code> / <code>Ṣ</code></td><td><code>S</code></td><td>Filed under <a href="letters/s.html">Volume S</a></td></tr>
+              <tr><td>Anusvāra</td><td><code>ṃ</code></td><td><code>M</code></td><td>Nasalization marker</td></tr>
+              <tr><td>Visarga</td><td><code>ḥ</code></td><td><code>H</code></td><td>Voiceless aspiration</td></tr>
+              <tr><td>Long e / o (Dravidian)</td><td><code>ē</code>, <code>ō</code></td><td><code>E</code>, <code>O</code></td><td>Used for South Indian names</td></tr>
+              <tr><td>Underbar consonants</td><td><code>ḻ ṟ ṉ ḵ ṯ</code></td><td>&mdash;</td><td>Tamil/Malayalam transliteration</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>2. Glossary of Recurring Purāṇic &amp; Epic Terms</h2>
+        <dl>
+          <dt>Avatāra</dt>
+          <dd>A descent or manifestation of a deity (especially Viṣṇu) into the phenomenal world to restore dharma. See <a href="letters/a.html#avatara">AVATĀRA</a>.</dd>
+          <dt>Itihāsa</dt>
+          <dd>Traditional epic-historical narrative (&ldquo;thus indeed it happened&rdquo;), denoting primarily the <i>Mahābhārata</i> and <i>Rāmāyaṇa</i>.</dd>
+          <dt>Kalpa</dt>
+          <dd>A vast cosmological cycle representing one day of Brahmā, encompassing a thousand mahāyugas.</dd>
+          <dt>Kāṇḍa</dt>
+          <dd>A major book or division of texts such as the <i>Rāmāyaṇa</i>.</dd>
+          <dt>Manvantara</dt>
+          <dd>The era or reign of a Manu; fourteen manvantaras comprise one kalpa.</dd>
+          <dt>Parva</dt>
+          <dd>A major book or section of the <i>Mahābhārata</i> (e.g., <i>Ādi Parva</i>, <i>Vana Parva</i>, <i>Śānti Parva</i>).</dd>
+          <dt>Purāṇa</dt>
+          <dd>A genre of ancient Sanskrit encyclopedic texts recounting cosmogony, genealogies of gods and sages, royal dynasties, and dharma.</dd>
+          <dt>Ṛṣi</dt>
+          <dd>A Vedic seer or sage to whom sacred hymns were revealed or who figures in Epic and Purāṇic narratives.</dd>
+          <dt>Skandha</dt>
+          <dd>A major book or canto of works such as the <i>Bhāgavata Purāṇa</i>.</dd>
+          <dt>Trimūrti</dt>
+          <dd>The triad of Brahmā (creator), Viṣṇu (preserver), and Śiva (dissolver).</dd>
+          <dt>Yuga</dt>
+          <dd>One of the four great world-ages: Kṛta (Satya), Tretā, Dvāpara, and Kali.</dd>
+        </dl>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>3. Selected Bibliography &amp; Abbreviations</h2>
+        <ul>
+          <li>Mani, Vettam. <i>Purāṇic Encyclopaedia: A Comprehensive Dictionary with Special Reference to the Epic and Purāṇic Literature</i>. Delhi: Motilal Banarsidass, 1975.</li>
+          <li>Cologne Digital Sanskrit Lexicon (CDSL). <i>PE Scan &amp; Digital Edition</i> (2014). <code>http://www.sanskrit-lexicon.uni-koeln.de/scans/PEScan/2014/</code></li>
+          <li>GRETIL &mdash; G&ouml;ttingen Register of Electronic Texts in Indian Languages. <code>http://gretil.sub.uni-goettingen.de/gretil.htm</code></li>
+          <li>Common entry abbreviations: <code>M.B.</code> = <i>Mahābhārata</i>; <code>V.R.</code> = <i>Vālmīki Rāmāyaṇa</i>; <code>Bhāg.</code> = <i>Bhāgavata Purāṇa</i>; <code>Ch.</code> = Chapter; <code>v.</code> = Verse.</li>
+        </ul>
+      </section>
+    </main>
+
+    
+<hr class="rule-thick">
+
+<nav class="webring" aria-label="Archive Navigation Ring">
+  <p class="center">
+    <b>[ Scholarly E-Text Ring:</b>
+    <a href="letters/y.html">&laquo; Vol. Y</a> |
+    <a href="index.html">Archive Index</a> |
+    <a href="index.html#search" class="js-random-entry">Random Entry</a> |
+    <a href="transliteration.html">Transliteration</a> |
+    <a href="colophon.html">Colophon</a> |
+    <a href="colophon.html">Colophon &raquo;</a>
+    <b>]</b>
+  </p>
+</nav>
+
+<hr>
+
+<footer>
+  <address>
+    <p><b>Source Edition:</b> Vettam Mani, <i>Purāṇic Encyclopaedia</i> (Delhi: Motilal Banarsidass, 1975).<br>
+    <b>Digital Text:</b> Cologne Digital Sanskrit Lexicon (CDSL) / GRETIL Version 25.01.2018 (<code>pese.dict.xdxf</code>).<br>
+    <b>HTML Archive Compiled:</b> December 30, 2026 &mdash; All 8,832 entries preserved without abridgement.<br>
+    <b>License:</b> <a href="LICENSE.txt">CC BY-NC-SA 3.0</a> (source text) &amp; MIT (HTML/CSS/JS presentation).<br>
+    <b>For comments or errata, consult:</b> <a href="colophon.html">Colophon &amp; Source Notes</a>.</p>
+    <p class="small">Best viewed with any standards-compliant browser (Netscape Navigator 2.0 spirit, adapted for desktop and mobile viewports from 320px upwards).<br>
+    <span class="status-tag">[ ARCHIVE STATUS: COMPLETE &mdash; 8,832 / 8,832 ENTRIES COMPILED ]</span></p>
+  </address>
+</footer>
+
+  </div>
+  <script src="assets/search-index.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>

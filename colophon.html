@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Source colophon, verbatim XDXF metadata, XML-to-HTML conversion mapping, and mobile adaptation log.">
+  <title>Colophon &amp; Source Notes &mdash; Purāṇic Encyclopaedia</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Last updated: 2026-12-30 -->
+<body id="top">
+  <div class="page-wrap">
+    <header>
+      <p class="eyebrow"><a href="index.html">Purāṇic Encyclopaedia</a> &gt; Colophon</p>
+      <h1 class="center">Colophon &amp; Source Notes</h1>
+      <p class="center subtitle">Verbatim Metadata, XML Markup Mapping &amp; Preservation Log</p>
+      <hr>
+      <nav class="alpha-nav" aria-label="Alphabetical Volumes">
+  <a href="index.html">Index</a>
+  <a href="letters/a.html" title="Volume A – Ā">A</a>
+  <a href="letters/b.html" title="Volume B">B</a>
+  <a href="letters/c.html" title="Volume C">C</a>
+  <a href="letters/d.html" title="Volume D – Ḍ">D</a>
+  <a href="letters/e.html" title="Volume E">E</a>
+  <a href="letters/f.html" title="Volume F">F</a>
+  <a href="letters/g.html" title="Volume G">G</a>
+  <a href="letters/h.html" title="Volume H">H</a>
+  <a href="letters/i.html" title="Volume I – Ī">I</a>
+  <a href="letters/j.html" title="Volume J">J</a>
+  <a href="letters/k.html" title="Volume K">K</a>
+  <a href="letters/l.html" title="Volume L">L</a>
+  <a href="letters/m.html" title="Volume M">M</a>
+  <a href="letters/n.html" title="Volume N – Ṅ">N</a>
+  <a href="letters/o.html" title="Volume O">O</a>
+  <a href="letters/p.html" title="Volume P">P</a>
+  <a href="letters/r.html" title="Volume R – Ṛ">R</a>
+  <a href="letters/s.html" title="Volume S – Ṣ">S</a>
+  <a href="letters/sh.html" title="Volume Ś">Ś</a>
+  <a href="letters/t.html" title="Volume T – Ṭ">T</a>
+  <a href="letters/u.html" title="Volume U – Ū">U</a>
+  <a href="letters/v.html" title="Volume V">V</a>
+  <a href="letters/y.html" title="Volume Y">Y</a>
+</nav>
+      <hr>
+    </header>
+
+    <main>
+      <section>
+        <h2>1. Verbatim Source Metadata (<code>pese.dict.xdxf</code>)</h2>
+        <p>Title in source XML: <b>Mani: Puranic Encyclopaedia</b></p>
+        <pre>Based on Mani, Vettam: Puranic Encyclopaedia. A comprehensive dictionary with special reference to the Epic and Puranic literature. Delhi : 1975
+
+
+      Input by Cologne Digital Sanskrit Lexicon (CDSL)
+      [GRETIL-Version vom 25.01.2018]
+
+
+      LICENSE
+      This file is based on pe.txt, available at
+      http://www.sanskrit-lexicon.uni-koeln.de/scans/PEScan/2014/web/webtc/download.html
+      (C) Copyright 2014 The Sanskrit Library and Thomas Malten under the following license:
+
+      All rights reserved other than those granted under the Creative Commons Attribution
+      Non-Commercial Share Alike license available in full at
+      http://creativecommons.org/licenses/by-nc-sa/3.0/legalcode, and summarized at
+      http://creativecommons.org/licenses/by-nc-sa/3.0/ .
+      Permission is granted to build upon this work non-commercially, as long as credit is explicitly
+      acknowledged exactly as described herein and derivative work is distributed under the same license.
+      (http://www.sanskrit-lexicon.uni-koeln.de/scans/PEScan/2014/downloads/peheader.xml)
+
+
+      MARKUP</pre>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>2. XML-to-HTML Conversion Mapping</h2>
+        <div class="table-scroll">
+          <table>
+            <caption>Table 1 &mdash; Transformation Rules Applied Across All 8,832 Entries</caption>
+            <thead>
+              <tr>
+                <th>XDXF Element</th>
+                <th>Rendered HTML</th>
+                <th>Treatment &amp; Rationale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>&lt;ar&gt;</code></td><td><code>&lt;div class="entry" id="..."&gt;&lt;dl&gt;</code></td><td>Each article receives a stable anchor slug for deep linking.</td></tr>
+              <tr><td><code>&lt;k&gt;</code></td><td><code>&lt;small&gt;&lt;code&gt;[HK: ...]&lt;/code&gt;&lt;/small&gt;</code></td><td>Preserves original Harvard-Kyoto key (multiline keys trimmed cleanly).</td></tr>
+              <tr><td><code>&lt;def&gt;&lt;b&gt;</code></td><td><code>&lt;dt&gt;&lt;b&gt;...&lt;/b&gt;&lt;/dt&gt;</code></td><td>Unicode display headword with diacritics.</td></tr>
+              <tr><td><code>&lt;p&gt;</code></td><td><code>&lt;p&gt;...&lt;/p&gt;</code></td><td>Standard paragraph text; <code>--</code> rendered as <code>&amp;mdash;</code>.</td></tr>
+              <tr><td><code>&lt;P&gt;</code></td><td><code>&lt;p class="xref"&gt;</code></td><td>Explicit uppercase cross-references highlighted with a left rule.</td></tr>
+              <tr><td><code>&lt;i&gt;</code></td><td><code>&lt;i&gt;...&lt;/i&gt;</code></td><td>Subsections, text titles, and Sanskrit terms preserved verbatim.</td></tr>
+              <tr><td><code>&lt;c&gt;</code></td><td><code>&lt;sup class="fn-mark"&gt;</code> / <code>&lt;span class="footnote-inline"&gt;</code></td><td>Preserves all 199 footnote markers and explanatory notes.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>3. Revision &amp; Build Log</h2>
+        <pre>
+[2026-12-30]  Complete HTML Archive v1.0
+  - Parsed 8,832 &lt;ar&gt; entries from pese.dict.xdxf (6,444,426 bytes XML)
+  - Generated 23 static alphabetical volume pages (letters/a.html .. letters/y.html, letters/sh.html)
+  - Generated index.html, transliteration.html, colophon.html, style.css, site.js, assets/search-index.js
+  - Self-hosted Castoro typeface (Tiro Typeworks, weights 400/500/600/700 normal &amp; italic) used exclusively throughout
+  - Zero external CDNs, zero frameworks; full progressive enhancement
+  - Responsive CSS media queries at 1024px, 768px, 414px, 375px, and 320px
+  - Minimum 44x44px touch targets on alphabetical navigation and search controls
+        </pre>
+      </section>
+    </main>
+
+    
+<hr class="rule-thick">
+
+<nav class="webring" aria-label="Archive Navigation Ring">
+  <p class="center">
+    <b>[ Scholarly E-Text Ring:</b>
+    <a href="transliteration.html">&laquo; Transliteration</a> |
+    <a href="index.html">Archive Index</a> |
+    <a href="index.html#search" class="js-random-entry">Random Entry</a> |
+    <a href="transliteration.html">Transliteration</a> |
+    <a href="colophon.html">Colophon</a> |
+    <a href="index.html">Main Index &raquo;</a>
+    <b>]</b>
+  </p>
+</nav>
+
+<hr>
+
+<footer>
+  <address>
+    <p><b>Source Edition:</b> Vettam Mani, <i>Purāṇic Encyclopaedia</i> (Delhi: Motilal Banarsidass, 1975).<br>
+    <b>Digital Text:</b> Cologne Digital Sanskrit Lexicon (CDSL) / GRETIL Version 25.01.2018 (<code>pese.dict.xdxf</code>).<br>
+    <b>HTML Archive Compiled:</b> December 30, 2026 &mdash; All 8,832 entries preserved without abridgement.<br>
+    <b>License:</b> <a href="LICENSE.txt">CC BY-NC-SA 3.0</a> (source text) &amp; MIT (HTML/CSS/JS presentation).<br>
+    <b>For comments or errata, consult:</b> <a href="colophon.html">Colophon &amp; Source Notes</a>.</p>
+    <p class="small">Best viewed with any standards-compliant browser (Netscape Navigator 2.0 spirit, adapted for desktop and mobile viewports from 320px upwards).<br>
+    <span class="status-tag">[ ARCHIVE STATUS: COMPLETE &mdash; 8,832 / 8,832 ENTRIES COMPILED ]</span></p>
+  </address>
+</footer>
+
+  </div>
+  <script src="assets/search-index.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>

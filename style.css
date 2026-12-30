@@ -1,0 +1,571 @@
+/* ==========================================================================
+   Purāṇic Encyclopaedia — Early-Internet Scholarly Aesthetic (Mobile-Adapted)
+   Self-hosted Typeface: Castoro (Tiro Typeworks) — used exclusively throughout.
+   Zero external CDNs, zero frameworks.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Castoro";
+  src: url("assets/fonts/Castoro-Regular.woff2") format("woff2"),
+       url("assets/fonts/Castoro-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Castoro";
+  src: url("assets/fonts/Castoro-Italic.woff2") format("woff2"),
+       url("assets/fonts/Castoro-Italic.woff") format("woff");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Castoro";
+  src: url("assets/fonts/Castoro-Medium.woff2") format("woff2"),
+       url("assets/fonts/Castoro-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Castoro";
+  src: url("assets/fonts/Castoro-MediumItalic.woff2") format("woff2"),
+       url("assets/fonts/Castoro-MediumItalic.woff") format("woff");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Castoro";
+  src: url("assets/fonts/Castoro-Semibold.woff2") format("woff2"),
+       url("assets/fonts/Castoro-Semibold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Castoro";
+  src: url("assets/fonts/Castoro-SemiboldItalic.woff2") format("woff2"),
+       url("assets/fonts/Castoro-SemiboldItalic.woff") format("woff");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Castoro";
+  src: url("assets/fonts/Castoro-Bold.woff2") format("woff2"),
+       url("assets/fonts/Castoro-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Castoro";
+  src: url("assets/fonts/Castoro-BoldItalic.woff2") format("woff2"),
+       url("assets/fonts/Castoro-BoldItalic.woff") format("woff");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #000000;
+  font-family: "Castoro", serif;
+  line-height: 1.45;
+  margin: 0;
+  padding: 0;
+}
+
+/* Classic early-browser link colours */
+a:link {
+  color: #0000EE;
+  text-decoration: underline;
+}
+a:visited {
+  color: #551A8B;
+}
+a:hover, a:focus {
+  color: #FF0000;
+}
+a:active {
+  color: #FF0000;
+}
+
+:focus-visible {
+  outline: 2px solid #0000EE;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #FFFFFF;
+  color: #0000EE;
+  padding: 0.6rem 1rem;
+  border: 2px solid #000000;
+  z-index: 1000;
+}
+.skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+/* Page Container — classic centered 600–820px reading column */
+.page-wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 2.5rem;
+}
+
+/* Headings */
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  margin: 0.4rem 0 0.35rem;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 1.35rem;
+  line-height: 1.25;
+  margin: 1.4rem 0 0.55rem;
+  border-bottom: 1px solid #C0C0C0;
+  padding-bottom: 0.2rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 1rem 0 0.4rem;
+}
+
+p {
+  margin: 0 0 0.85rem;
+}
+
+.center {
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: #333333;
+}
+
+.subtitle {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.small {
+  font-size: 0.88rem;
+}
+
+.muted {
+  color: #444444;
+}
+
+/* Classic horizontal rules */
+hr {
+  border: 0;
+  border-top: 2px groove #C0C0C0;
+  margin: 1.1rem 0;
+}
+
+hr.rule-thick {
+  border-top: 3px double #808080;
+}
+
+/* Monospace & preformatted text */
+code, pre, kbd {
+  font-family: "Castoro", serif;
+}
+
+code {
+  font-size: 0.92em;
+  background-color: #F4F4F4;
+  padding: 0.05rem 0.25rem;
+}
+
+pre {
+  background-color: #F4F4F4;
+  border: 1px solid #808080;
+  padding: 0.75rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  font-size: 0.84rem;
+  line-height: 1.35;
+  margin: 0.75rem 0 1rem;
+}
+
+/* Quotations */
+blockquote {
+  border-left: 3px solid #808080;
+  margin: 0.8rem 0 1rem 1rem;
+  padding: 0.3rem 0.9rem;
+  color: #1A1A1A;
+  background-color: #FAFAFA;
+}
+
+/* Classic <table border="1"> reproduction with responsive scroll wrapper */
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 0.75rem 0 1rem;
+  border: 1px solid #C0C0C0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: bold;
+  padding: 0.4rem 0.5rem;
+  background-color: #E8E8E8;
+  border-bottom: 1px solid #808080;
+}
+
+th, td {
+  border: 1px solid #808080;
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background-color: #DCDCDC;
+  font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #F8F8F8;
+}
+
+td.num, th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Alphabetical navigation strip */
+.alpha-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.2rem;
+  margin: 0.4rem 0;
+}
+
+.alpha-nav a,
+.alpha-nav .nav-current {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid #C0C0C0;
+  background-color: #F4F4F4;
+  font-family: "Castoro", serif;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.alpha-nav a:hover,
+.alpha-nav a:focus {
+  background-color: #E6E6FF;
+  text-decoration: underline;
+}
+
+.alpha-nav .nav-current {
+  background-color: #000000;
+  color: #FFFFFF;
+  border-color: #000000;
+}
+
+/* Search & filter box */
+.filter-box {
+  background-color: #F4F4F4;
+  border: 1px solid #808080;
+  padding: 0.75rem 0.9rem;
+  margin: 0.9rem 0 1.1rem;
+}
+
+.search-row {
+  display: flex;
+  gap: 0.45rem;
+  margin: 0.45rem 0 0.4rem;
+}
+
+.search-row input[type="search"] {
+  flex: 1;
+  min-height: 44px;
+  padding: 0.4rem 0.6rem;
+  font-family: "Castoro", serif;
+  font-size: 1rem;
+  border: 1px solid #808080;
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+.search-row button {
+  min-width: 72px;
+  min-height: 44px;
+  padding: 0.4rem 0.75rem;
+  font-family: "Castoro", serif;
+  font-size: 0.92rem;
+  border: 1px solid #000000;
+  background-color: #DCDCDC;
+  color: #000000;
+  cursor: pointer;
+}
+
+.search-row button:hover,
+.search-row button:focus {
+  background-color: #C0C0C0;
+}
+
+#search-results {
+  margin-top: 0.6rem;
+  padding-left: 1.25rem;
+}
+
+#search-results li {
+  margin-bottom: 0.45rem;
+}
+
+/* Volume table of contents */
+details.vol-toc {
+  border: 1px solid #C0C0C0;
+  padding: 0.55rem 0.75rem;
+  background-color: #FAFAFA;
+  margin: 0.8rem 0;
+}
+
+details.vol-toc summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+ul.toc-columns {
+  column-count: 3;
+  column-gap: 1.2rem;
+  padding-left: 1.2rem;
+  margin: 0.5rem 0 0.25rem;
+  font-size: 0.92rem;
+}
+
+ul.toc-columns li {
+  margin-bottom: 0.25rem;
+  break-inside: avoid;
+}
+
+/* Definition lists & dictionary entries */
+dl {
+  margin: 0.6rem 0;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 0.75rem;
+}
+
+dd {
+  margin: 0.25rem 0 0.6rem 1.4rem;
+}
+
+.entry {
+  border-bottom: 1px dotted #C0C0C0;
+  padding: 0.7rem 0 0.6rem;
+}
+
+.entry dl {
+  margin: 0;
+}
+
+.entry dt {
+  margin-top: 0;
+  font-size: 1.08rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+
+.entry dd {
+  margin: 0.35rem 0 0 1.25rem;
+}
+
+.hk-tag code {
+  font-weight: normal;
+  font-size: 0.82rem;
+  color: #333333;
+}
+
+.back-top {
+  font-family: "Castoro", serif;
+  font-size: 0.8rem;
+  margin-left: auto;
+  padding: 0.2rem 0.3rem;
+}
+
+.xref {
+  background-color: #F8F8F8;
+  border-left: 2px solid #808080;
+  padding: 0.2rem 0.5rem;
+}
+
+.fn-mark {
+  font-weight: bold;
+  color: #8B0000;
+}
+
+.footnote-inline {
+  font-size: 0.92em;
+  color: #222222;
+}
+
+.footnote {
+  font-size: 0.9rem;
+  color: #333333;
+  border-top: 1px dashed #C0C0C0;
+  padding-top: 0.35rem;
+}
+
+/* Footer & classic <address> */
+address {
+  font-style: normal;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.webring {
+  font-size: 0.9rem;
+}
+
+.status-tag {
+  font-family: "Castoro", serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+}
+
+/* Notice banner (scholarly plain-text callout) */
+.notice-box {
+  border: 1px solid #808080;
+  background-color: #FAFAFA;
+  padding: 0.65rem 0.85rem;
+  margin: 0.85rem 0;
+  font-size: 0.94rem;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints: 1024px, 768px, 414px, 375px, 320px
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .page-wrap {
+    max-width: 780px;
+  }
+}
+
+@media (max-width: 768px) {
+  ul.toc-columns {
+    column-count: 2;
+  }
+  .page-wrap {
+    padding: 0.9rem 1rem 2rem;
+  }
+}
+
+@media (max-width: 414px) {
+  body {
+    font-size: 16px;
+  }
+  h1 {
+    font-size: 1.55rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+  }
+  .page-wrap {
+    padding: 0.75rem 0.75rem 1.75rem;
+  }
+  ul.toc-columns {
+    column-count: 1;
+  }
+  .search-row {
+    flex-direction: column;
+  }
+  .search-row button {
+    width: 100%;
+  }
+  .entry dd, dd {
+    margin-left: 0.75rem;
+  }
+  blockquote {
+    margin-left: 0.4rem;
+    padding: 0.3rem 0.6rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .alpha-nav a,
+  .alpha-nav .nav-current {
+    min-width: 40px;
+    min-height: 44px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 320px) {
+  h1 {
+    font-size: 1.38rem;
+  }
+  .page-wrap {
+    padding: 0.6rem 0.55rem 1.5rem;
+  }
+  th, td {
+    padding: 0.35rem 0.4rem;
+    font-size: 0.88rem;
+  }
+}
+
+/* Enforce Castoro exclusively across all elements including form controls & code */
+html, body, h1, h2, h3, h4, h5, h6, p, li, dt, dd, th, td, caption,
+blockquote, pre, code, kbd, samp, input, button, select, textarea,
+address, summary, small, strong, b, em, i, .alpha-nav a, .alpha-nav .nav-current,
+.back-top, .status-tag, .hk-tag code {
+  font-family: "Castoro", serif;
+}
+
